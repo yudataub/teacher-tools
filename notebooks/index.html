@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>שאל את המחברות – שאלה אחת לכל מחברות NotebookLM שלכם: הורדה ומדריך התקנה</title>
+<meta name="description" content="תוכנה חינמית בעברית למחשב: מסמנים כמה מחברות NotebookLM, שואלים פעם אחת, ומקבלים תשובה מכל מחברת במסך אחד. עם מדריך התקנה צעד אחר צעד.">
+<style>
+  :root { --navy:#3b2a78; --teal:#6d3fc4; --green:#1e8e4f; --amber:#b7791f; --ink:#1b2333; --muted:#5b6475; --bg:#f8f6fc; --card:#fff; --line:#e4def0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; font-size:17px; }
+  a { color:var(--navy); }
+  .hero { background:linear-gradient(135deg,#3b2a78,#7c4fe0); color:#fff; padding:36px 16px 30px; }
+  .hero .in { max-width:960px; margin:0 auto; }
+  .hero h1 { font-size:34px; line-height:1.25; margin:0 0 10px; }
+  .hero p { font-size:19px; margin:0 0 18px; max-width:760px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:13px 22px; border-radius:12px; font-weight:700; text-decoration:none; font-size:17px; }
+  .btn.dl { background:#ffd166; color:#1b2333; }
+  .btn.dash { background:rgba(255,255,255,.15); color:#fff; border:2px solid rgba(255,255,255,.6); }
+  .small { font-size:14px; opacity:.9; margin-top:10px; }
+  main { max-width:960px; margin:0 auto; padding:24px 16px 40px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 22px; margin-bottom:18px; }
+  .shot { display:block; width:100%; height:auto; border-radius:14px; border:1px solid var(--line); margin-bottom:18px; }
+  h2 { font-size:24px; margin:0 0 10px; color:var(--navy); }
+  ol.steps { counter-reset:s; list-style:none; padding:0; margin:10px 0; }
+  ol.steps > li { counter-increment:s; position:relative; padding:4px 48px 10px 0; }
+  ol.steps > li::before { content:counter(s); position:absolute; right:0; top:2px; width:34px; height:34px; border-radius:50%; background:var(--teal); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+  .feat { background:#f5f1fd; border-radius:12px; padding:14px 16px; }
+  .feat b { display:block; font-size:18px; margin-bottom:4px; }
+  .note { background:#fff8e6; border-inline-start:5px solid var(--amber); padding:12px 16px; border-radius:10px; margin:12px 0; }
+  .ok { background:#eaf7ef; border-inline-start:5px solid var(--green); padding:12px 16px; border-radius:10px; margin:12px 0; }
+  code { background:#eef1f6; border-radius:6px; padding:1px 6px; font-size:15px; direction:ltr; unicode-bidi:embed; word-break:break-all; }
+  details { border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:8px 0; background:#fcfbff; }
+  details summary { cursor:pointer; font-weight:700; }
+  .sig { margin-top:28px; padding:16px 20px; border-radius:14px; background:linear-gradient(135deg,#eef2ff,#fdf6e3); font-size:15px; }
+  @media (max-width:760px) { .hero h1 { font-size:27px; } section { padding:16px; } }
+</style>
+<meta property="og:title" content="שאל את המחברות – שאלה אחת לכל מחברות NotebookLM שלכם: הורדה ומדריך התקנה">
+<meta property="og:description" content="תוכנה חינמית בעברית למחשב: מסמנים כמה מחברות NotebookLM, שואלים פעם אחת, ומקבלים תשובה מכל מחברת במסך אחד. עם מדריך התקנה צעד אחר צעד.">
+<meta property="og:image" content="https://www.kol-toda.co.il/teacher-tools/og/sr-teacher-tools-notebooks-index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/teacher-tools/notebooks/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/teacher-tools/notebooks/">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="in">
+    <h1>שאל את המחברות</h1>
+    <p>יש לכם הרבה מחברות ב-NotebookLM? במקום לפתוח אחת אחת, מסמנים את המחברות, שואלים פעם אחת, ומקבלים תשובה מכל מחברת במסך אחד. חינם.</p>
+    <div class="btns">
+      <a class="btn dl" href="https://github.com/yudataub/kol-apps/releases/download/notebooks/NotebooksApp-install.zip">⬇ הורדת התוכנה (ZIP)</a>
+      <a class="btn dash" href="#start">📖 איך מתקינים</a>
+    </div>
+    <div class="small">ל-Windows 10 ו-11 · צריך Google Chrome וחשבון Google עם מחברות ב-NotebookLM · <a style="color:#fff" href="../">← לארגז הכלים למורה</a></div>
+  </div>
+</header>
+
+<main>
+  <img class="shot" src="img/notebooks-main.webp" width="1280" height="860" alt="מסך התוכנה: רשימת המחברות מימין, השאלה למעלה והתשובה באמצע">
+
+  <section id="what">
+    <h2>מה אפשר לעשות</h2>
+    <div class="grid">
+      <div class="feat"><b>🔍 שאלה אחת, הרבה מחברות</b>מסמנים כמה מחברות שרוצים ומקבלים תשובה מכל אחת, עם הפניות למקורות.</div>
+      <div class="feat"><b>📚 סדר במחברות</b>מחלקים את המחברות לנושאים, גוררים ומשנים שמות.</div>
+      <div class="feat"><b>↩ ממשיכים את השיחה</b>שואלים שאלת המשך, או מבקשים מצגת, אינפוגרפיקה או מפת חשיבה.</div>
+      <div class="feat"><b>📖 טקסט ארוך בחלקים</b>"מעבד פסוקים": מדביקים פרשה שלמה, והתוכנה עוברת עליה קטע אחר קטע.</div>
+      <div class="feat"><b>💾 הכול נשמר</b>שומרים תשובות לקובץ, וחוזרים לשאלות קודמות.</div>
+      <div class="feat"><b>🔑 מתחבר לבד</b>כשהחיבור ל-NotebookLM מתנתק, התוכנה מתחברת מחדש בעצמה.</div>
+    </div>
+  </section>
+
+  <section id="start">
+    <h2>התקנה (כ-5 דקות)</h2>
+    <ol class="steps">
+      <li><a href="https://github.com/yudataub/kol-apps/releases/download/notebooks/NotebooksApp-install.zip">מורידים את קובץ ה-ZIP</a>.</li>
+      <li>לוחצים עליו בלחצן הימני ← <b>"חלץ הכול"</b> ← <b>"חלץ"</b>. בלי השלב הזה ההתקנה לא תעבוד.</li>
+      <li>בתיקייה שנפתחה נכנסים ל-<b>NotebooksApp</b> ולוחצים פעמיים על <b>INSTALL.bat</b>.</li>
+      <li>אם מופיע חלון כחול "Windows הגן על המחשב": לוחצים <b>"מידע נוסף"</b> ← <b>"הפעל בכל זאת"</b>. זה מופיע בתוכנות קטנות שלא קנו תעודה ממיקרוסופט.</li>
+      <li>מחכים. לא סוגרים את החלון השחור, עד שמופיעה ההודעה <b>"ההתקנה הסתיימה"</b>.</li>
+    </ol>
+    <div class="note">צריך חיבור לאינטרנט וכ-500MB פנויים. ההתקנה מורידה לבד את Python ואת הספריות. לא צריך הרשאת מנהל.</div>
+  </section>
+
+  <section id="login">
+    <h2>התחברות – רק בפעם הראשונה</h2>
+    <ol class="steps">
+      <li>מופיעה הודעת ברוכים הבאים. לוחצים <b>"אישור"</b>.</li>
+      <li>נפתח חלון כרום חדש. מתחברים בו לחשבון Google <b>שבו נמצאות המחברות שלכם</b>.</li>
+      <li>כשמופיעות המחברות, <b>לא עושים כלום</b>: החלון נסגר לבד תוך דקה, והתוכנה נפתחת בדפדפן.</li>
+    </ol>
+    <div class="ok">מעכשיו פותחים מהקיצור <b>"שאל את המחברות"</b> שבשולחן העבודה.</div>
+  </section>
+
+  <section id="use">
+    <h2>איך שואלים</h2>
+    <ol class="steps">
+      <li>מימין מסמנים ✓ ליד המחברות שרוצים לשאול.</li>
+      <li>כותבים שאלה ולוחצים <b>"שלח שאלה"</b>.</li>
+      <li>עוברים בין התשובות עם <b>"הבא"</b> ו<b>"הקודם"</b>. בשורה שמתחת אפשר לכתוב שאלת המשך.</li>
+    </ol>
+  </section>
+
+  <section id="privacy">
+    <h2>חשוב לדעת</h2>
+    <ul>
+      <li><b>הסיסמה שלכם לא מגיעה אלינו.</b> מקלידים אותה רק באתר של Google. פרטי החיבור נשמרים במחשב שלכם בלבד, ולכן לא כדאי להתקין במחשב ציבורי.</li>
+      <li><b>התוכנה לא של Google.</b> היא עובדת עם NotebookLM בדרך לא רשמית. אם Google משנה משהו, היא עלולה להפסיק לעבוד עד שיוצא עדכון. השימוש באחריותכם.</li>
+      <li><b>יש מכסה.</b> כל מחברת שמסמנים נספרת כשאלה אחת במכסה היומית של NotebookLM.</li>
+      <li><b>עדכונים מגיעים לבד.</b> בקבצים ששומרים מופיעה בסוף שורה עם קישור למאגר הקול החמישי.</li>
+    </ul>
+  </section>
+
+  <section id="faq">
+    <h2>שאלות ותקלות</h2>
+    <details><summary>כתוב "פג תוקף ההתחברות"</summary>
+      <p>לוחצים <b>"🔑 חידוש חיבור"</b> למעלה. אם Google מבקשת סיסמה, ייפתח חלון כרום: מתחברים, מחכים שייסגר ומרעננים את הדף.</p></details>
+    <details><summary>חלון הכרום נסגר לפני שהספקתי להתחבר</summary>
+      <p>יש 5 דקות להתחבר. פותחים שוב את הקיצור ומנסים שוב.</p></details>
+    <details><summary>המחברות שלי לא מופיעות</summary>
+      <p>כנראה התחברתם לחשבון Google אחר. מסירים את התוכנה לפי "איך מסירים?" שלמטה, ומתקינים שוב עם החשבון הנכון.</p></details>
+    <details><summary>הופיע פס "גוגל שינתה משהו"</summary>
+      <p>לוחצים על הכפתור "עדכן את הספרייה" שבפס ומחכים כדקה.</p></details>
+    <details><summary>ההתקנה נעצרה, ויש לי סינון אינטרנט</summary>
+      <p>מבקשים מהסינון לפתוח את <code>github.com</code>, <code>astral.sh</code> ו-<code>pypi.org</code>, ומריצים שוב את INSTALL.bat. גם NotebookLM עצמו צריך להיות פתוח אצלכם. לא בדקנו את התוכנה עם כל הסינונים.</p></details>
+    <details><summary>איך מסירים?</summary>
+      <p>מפעילים מחדש את המחשב, ומוחקים את התיקיות <code>%LOCALAPPDATA%\KolNotebooks</code> ו-<code>%USERPROFILE%\.notebooklm-mcp-cli\profiles\kolnotebooks</code> ואת הקיצור משולחן העבודה. כך נמחקים גם פרטי החיבור. התשובות ששמרתם נשארות בתיקיית המסמכים.</p></details>
+  </section>
+
+  <div class="sig">📚 עוד חומרי לימוד וכלים למורה – חינם, במאגר הקול החמישי: <a href="https://www.kol-toda.co.il/teacher-tools/">ארגז הכלים למורה</a><br>
+    המאגר המלא: <a href="https://www.kol-toda.co.il/">https://www.kol-toda.co.il/</a></div>
+</main>
+</body>
+</html>
