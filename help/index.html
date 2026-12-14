@@ -210,5 +210,6 @@ $('f').onsubmit = async (e) => {
 refresh();
 setInterval(() => { if (codes().some((c) => !cache[c] || (cache[c].status !== 'answered' && !cache[c].missing))) refresh(); }, 20000);
 </script>
+<script src="/teacher-tools/app-feedback.js" data-app="remote-help" data-name="בקשת עזרה" defer></script>
 </body>
 </html>
